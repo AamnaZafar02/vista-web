@@ -139,7 +139,7 @@ const Navbar = () => {
         <div className="top-utility-bar">
           <div className="top-bar-inner">
             <div className="top-bar-left">
-              <a href="tel:+92519261000"><Phone size={12} /><span>+92-51-926-1000</span></a>
+              <a href="tel:+923412815683"><Phone size={12} /><span>+92 341 2815683</span></a>
               <span className="top-bar-divider">|</span>
               <a href="mailto:corporate@vista-alliance.com"><Mail size={12} /><span>corporate@vista-alliance.com</span></a>
               <span className="top-bar-divider top-bar-extra">|</span>
@@ -298,7 +298,7 @@ const Navbar = () => {
                 <NavLink to="/team" onClick={() => setIsOpen(false)}>Careers</NavLink>
               </div>
               <div className="drawer-corp-contact">
-                <a href="tel:+92519261000"><Phone size={13} /> +92-51-926-1000</a>
+                <a href="tel:+923412815683"><Phone size={13} /> +92 341 2815683</a>
                 <a href="mailto:corporate@vista-alliance.com"><Mail size={13} /> corporate@vista-alliance.com</a>
               </div>
               <div className="drawer-corp-socials">

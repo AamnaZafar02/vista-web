@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Mail, CheckCircle2, ArrowRight, Phone, MapPin } from 'lucide-react';
+import { Mail, CheckCircle2, ArrowRight, Phone, MapPin, MessageCircle } from 'lucide-react';
 import logoImg from '../../assets/image.jpeg';
 import './Footer.css';
 
@@ -92,11 +92,29 @@ const Footer = () => {
             <h4 className="footer-col-title">Get In Touch</h4>
             <div className="footer-contact-item">
               <MapPin size={15} className="footer-contact-icon" />
-              <span>VISTA Advanced R&amp;D Center, Islamabad, Pakistan</span>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Building+221,+Phase+A,+Dream+Garden,+Lahore,+Pakistan"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="footer-contact-link"
+              >
+                Building 221, Phase A, Dream Garden, Lahore, Pakistan.
+              </a>
             </div>
             <div className="footer-contact-item">
               <Phone size={15} className="footer-contact-icon" />
-              <a href="tel:+92519261000" className="footer-contact-link">+92-51-926-1000</a>
+              <a href="tel:+923412815683" className="footer-contact-link">+92 341 2815683</a>
+            </div>
+            <div className="footer-contact-item">
+              <MessageCircle size={15} className="footer-contact-icon" />
+              <a
+                href="https://wa.me/923412815683"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="footer-contact-link"
+              >
+                WhatsApp: +92 341 2815683
+              </a>
             </div>
             <div className="footer-contact-item">
               <Mail size={15} className="footer-contact-icon" />

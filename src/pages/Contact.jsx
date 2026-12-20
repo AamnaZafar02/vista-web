@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { MapPin, Phone, Mail, Send, CheckCircle2, AlertCircle, Loader2 } from 'lucide-react';
+import { MapPin, Phone, Mail, Send, CheckCircle2, AlertCircle, Loader2, MessageCircle } from 'lucide-react';
 import Card from '../components/UI/Card';
 import Button from '../components/UI/Button';
 
@@ -143,7 +143,18 @@ const Contact = () => {
                   </div>
                   <div style={{ minWidth: 0 }}>
                     <h4 style={{ margin: '0 0 0.2rem', fontSize: '1.05rem', color: 'var(--color-text)' }}>Location</h4>
-                    <p style={{ margin: 0, color: 'var(--color-text-light)' }}>13 km, Raiwind Road, Chamru Pur,<br />Lahore, 54000, Pakistan</p>
+                    <p style={{ margin: 0, color: 'var(--color-text-light)' }}>
+                      <a
+                        href="https://www.google.com/maps/search/?api=1&query=Building+221,+Phase+A,+Dream+Garden,+Lahore,+Pakistan"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        style={{ color: 'inherit', textDecoration: 'none', transition: 'color 0.2s ease' }}
+                        onMouseOver={(e) => { e.currentTarget.style.color = 'var(--color-primary)'; }}
+                        onMouseOut={(e) => { e.currentTarget.style.color = 'inherit'; }}
+                      >
+                        Building 221, Phase A, Dream Garden, Lahore, Pakistan.
+                      </a>
+                    </p>
                   </div>
                 </div>
                 <div style={{ display: 'flex', alignItems: 'flex-start', gap: '1rem' }}>
@@ -161,7 +172,36 @@ const Contact = () => {
                   </div>
                   <div style={{ minWidth: 0 }}>
                     <h4 style={{ margin: '0 0 0.2rem', fontSize: '1.05rem', color: 'var(--color-text)' }}>Phone</h4>
-                    <p style={{ margin: 0, color: 'var(--color-text-light)' }}>+92 333 5546844</p>
+                    <p style={{ margin: 0, color: 'var(--color-text-light)' }}>
+                      <a
+                        href="tel:+923412815683"
+                        style={{ color: 'inherit', textDecoration: 'none', fontWeight: '500', transition: 'color 0.2s ease' }}
+                        onMouseOver={(e) => { e.currentTarget.style.color = 'var(--color-primary)'; }}
+                        onMouseOut={(e) => { e.currentTarget.style.color = 'inherit'; }}
+                      >
+                        +92 341 2815683
+                      </a>
+                    </p>
+                  </div>
+                </div>
+                <div style={{ display: 'flex', alignItems: 'flex-start', gap: '1rem' }}>
+                  <div style={{ padding: '0.65rem', backgroundColor: 'rgba(0, 0, 128, 0.08)', borderRadius: '50%', flexShrink: 0 }}>
+                    <MessageCircle size={20} color="var(--color-primary)" />
+                  </div>
+                  <div style={{ minWidth: 0 }}>
+                    <h4 style={{ margin: '0 0 0.2rem', fontSize: '1.05rem', color: 'var(--color-text)' }}>WhatsApp</h4>
+                    <p style={{ margin: 0, color: 'var(--color-text-light)' }}>
+                      <a
+                        href="https://wa.me/923412815683"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        style={{ color: 'inherit', textDecoration: 'none', fontWeight: '500', transition: 'color 0.2s ease' }}
+                        onMouseOver={(e) => { e.currentTarget.style.color = 'var(--color-primary)'; }}
+                        onMouseOut={(e) => { e.currentTarget.style.color = 'inherit'; }}
+                      >
+                        +92 341 2815683
+                      </a>
+                    </p>
                   </div>
                 </div>
               </div>
@@ -169,8 +209,8 @@ const Contact = () => {
 
             <Card style={{ padding: '0.85rem', flex: 1, minHeight: '250px', display: 'flex', alignItems: 'center', justifyContent: 'center', backgroundColor: 'var(--color-surface)', overflow: 'hidden' }} hoverEffect={false}>
               <iframe
-                title="VISTA Location Map"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3405.8456143527264!2d74.23862211514757!3d31.391746981413233!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3919018a82da267d%3A0x1ebef04780517865!2sRiphah%20International%20University%2C%20Lahore%20Campus!5e0!3m2!1sen!2s!4v1625565000000!5m2!1sen!2s"
+                title="VISTA Location Map — Building 221, Phase A, Dream Garden, Lahore, Pakistan"
+                src="https://maps.google.com/maps?q=Building%20221%2C%20Phase%20A%2C%20Dream%20Garden%2C%20Lahore%2C%20Pakistan&t=&z=15&ie=UTF8&iwloc=&output=embed"
                 width="100%"
                 height="100%"
                 style={{ border: 0, minHeight: '260px', borderRadius: 'var(--radius-md)' }}
